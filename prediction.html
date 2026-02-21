@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predictive Analytics in Health Care</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            /* Background Image */
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+            url("prediction.jpeg") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        ul li a {
+            display: block;
+            padding: 14px 20px;
+            text-decoration: none;
+            color: white;   /* 🔥 This makes text white */
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Predictive Analytics in Health Care</h1>
+    <p>Using Machine Learning Tools and Techniques</p>
+</header>
+
+<ul>
+    <li><a href="home.html"> HOME </a></li>
+</ul>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Patient Health Data</h2>
+
+        <form id="predictionForm">
+
+            <label>Age</label>
+            <input type="number" id="age" required>
+
+            <label>Gender</label>
+            <select id="gender">
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <label>Blood Pressure</label>
+            <select id="bp">
+                <option>Low</option>
+                <option>Normal</option>
+                <option>High</option>
+            </select>
+
+            <label>Cholesterol</label>
+            <select id="cholesterol">
+                <option>Normal</option>
+                <option>High</option>
+                <option>Low</option>
+            </select>
+
+            <h3>Symptoms</h3>
+
+            <div class="checkbox-group">
+                <label><input type="checkbox" id="fever"> Fever</label>
+                <label><input type="checkbox" id="headache"> Headache</label>
+                <label><input type="checkbox" id="fatigue"> Fatigue</label>
+                <label><input type="checkbox" id="nausea"> Nausea</label>
+                <label><input type="checkbox" id="vomiting"> Vomiting</label>
+                <label><input type="checkbox" id="cough"> Cough</label>
+                <label><input type="checkbox" id="bodypain"> Body Pain</label>
+               
+            </div>
+
+            <button type="submit">Predict Disease</button>
+
+        </form>
+    </div>
+
+    <div class="card result-card">
+        <h2>Prediction Result</h2>
+        <div id="result">Waiting for input...</div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Final Year Project - PREDICTIVE ANALYTICS IN HEALTH CARE USING MACHINE LEARNING TOOLS AND TECHNIQUES</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

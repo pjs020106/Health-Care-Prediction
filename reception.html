@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reception - Healthcare Prediction System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+
+            /* Very light overlay */
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+                        url("r2.jpeg") no-repeat center center fixed;
+
+            background-size: cover;
+        }
+
+        header {
+            background-color: #0a66c2;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        ul li a {
+            display: block;
+            padding: 14px 20px;
+            text-decoration: none;
+            color: white;   /* 🔥 This makes text white */
+        }
+
+        /* Remove blur */
+        .container {
+            width: 65%;
+            margin: 60px auto;
+            padding: 30px;
+            border-radius: 15px;
+
+            background: rgba(255, 255, 255, 0.4);  /* Reduced white */
+            box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #0a66c2;
+        }
+
+        p {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            width: 240px;
+            background: rgba(255,255,255,0.7);
+            padding: 20px;
+            margin: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: #0a66c2;
+        }
+
+        .timing {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .btn {
+            display: block;
+            width: 250px;
+            margin: 30px auto;
+            padding: 12px;
+            background: #0a66c2;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #084a91;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hospital Reception & Patient Services</h1>
+</header>
+
+<ul>
+    <li><a href="home.html"> HOME </a></li>
+</ul>
+
+<div class="container">
+
+    <h2>Welcome to Healthcare Prediction Center</h2>
+
+    <p>
+        Our reception ensures smooth patient registration,
+        appointment scheduling, and access to AI-based
+        disease prediction services.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Patient Registration</h3>
+            <p>Secure and fast patient data entry system.</p>
+        </div>
+
+        <div class="card">
+            <h3>Appointment Booking</h3>
+            <p>Schedule doctor consultations easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Disease Prediction</h3>
+            <p>Advanced machine learning health analysis.</p>
+        </div>
+
+    </div>
+
+    <div class="timing">
+        <b>Working Hours:</b><br>
+        Monday – Saturday : 9:00 AM – 8:00 PM <br>
+        Sunday : Emergency Services Only
+    </div>
+
+    <a href="prediction.html" class="btn">Proceed to Health Prediction</a>
+
+</div>
+
+<footer>
+    Final Year Project - Predictive Analytics in Health Care
+</footer>
+
+</body>
+</html>
